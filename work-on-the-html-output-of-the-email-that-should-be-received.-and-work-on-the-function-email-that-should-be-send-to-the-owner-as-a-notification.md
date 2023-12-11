@@ -1,0 +1,1 @@
+need to work on finding a good html template design to receive an email that have a list of the information on a proper manner.
