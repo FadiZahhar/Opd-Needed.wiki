@@ -1,1 +1,1 @@
-also hide show district if other than lebanon.
+done.
